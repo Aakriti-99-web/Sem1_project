@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Shopnow</title>
+    <link rel="stylesheet" href="code.css">
+</head>
+<body>
+    <!-- Header: logo, search bar, account links -->
+    <header id="top">
+        <h1><a href="#top">Shopnow</a></h1>
+        <form action="index.html" method="get">
+            <label for="search">Search</label>
+            <input type="search" id="search" name="search" placeholder="Search products">
+            <input type="submit" value="Go">
+        </form>
+        <p><a href="#signin">Sign In</a> | <a href="#cart">Cart (2)</a></p>
+    </header>
+
+    <!-- Navigation menu -->
+    <nav>
+      <ul>
+        <li><a href="#top">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#cart">Cart</a></li>
+        <li><a href="#checkout">Checkout</a></li>
+      </ul>
+    </nav>
+
+    <main>
+        <section class="banner">
+            <h2>Year End Sale</h2>
+            <p>Good deals on electronics, fashion and books.</p>
+            <a class="button" href="#products">Shop Now</a>
+        </section>
+    
+        <h2 id="products">All Products</h2>
+        <article class="card">
+            <img src="shopping (3).webp" alt="Wireless Headphones">
+            <h3>Wireless Headphones</h3>
+            <p class="price">&#8377;1499 <del>&#8377;2999</del></p>
+            <a class="button" href="#cart">Add to Cart</a>
+        </article>
+        <article class="card">
+            <img src="shopping (4).webp" alt="Smart Watch">
+            <h3>Smart Watch</h3>
+            <p class="price">&#8377;2299 <del>&#8377;3999</del></p>
+            <a class="button" href="#cart">Add to Cart</a>
+        </article>
+        <article class="card">
+            <img src="shopping (2).webp" alt="Bluetooth Speaker">
+            <h3>Bluetooth Speaker</h3>
+            <p class="price">&#8377;999 <del>&#8377;1799</del></p>
+            <a class="button" href="#cart">Add to Cart</a>
+        </article>
+        <article class="card">
+            <img src="tshirt.webp" alt="Cotton T-Shirt">
+            <h3>Cotton T-Shirt</h3>
+            <p class="price">&#8377;399 <del>&#8377;799</del></p>
+            <a class="button" href="#cart">Add to Cart</a>
+        </article>
+        <article class="card">
+            <img src="images.jpeg" alt="Running Shoes">
+            <h3>Running Shoes</h3>
+            <p class="price">&#8377;1799 <del>&#8377;2999</del></p>
+            <a class="button" href="#cart">Add to Cart</a>
+        </article>
+        <article class="card">
+            <img src="shopping.webp" alt="College Backpack">
+            <h3>College Backpack</h3>
+            <p class="price">&#8377;899 <del>&#8377;1499</del></p>
+            <a class="button" href="#cart">Add to Cart</a>
+        </article>
+        <article class="card">
+            <img src="61eVQ32eoyL._AC_UY1100_.jpg" alt="Web Design Book">
+            <h3>Lower</h3>
+            <p class="price">&#8377;450 <del>&#8377;600</del></p>
+            <a class="button" href="#cart">Add to Cart</a>
+        </article>
+        <article class="card">
+            <img src="images.webp" alt="Story Novel">
+            <h3>Story Novel</h3>
+            <p class="price">&#8377;250 <del>&#8377;399</del></p>
+            <a class="button" href="#cart">Add to Cart</a>
+        </article>
+        <div class="end"></div>
+        <h2 id="cart">Shopping Cart</h2>
+        <table>
+            <thead><tr><th>Product</th><th>Price</th><th>Qty</th><th>Total</th></tr></thead>
+            <tbody>
+                <tr><td>Wireless Headphones</td><td>&#8377;1499</td><td>1</td><td>&#8377;1499</td></tr>
+                <tr><td>Cotton T-Shirt</td><td>&#8377;399</td><td>2</td><td>&#8377;798</td></tr>
+            </tbody>
+            <tfoot><tr><th colspan="3">Grand Total</th><th>&#8377;2297</th></tr></tfoot>
+        </table>
+        <p><a class="button" href="#checkout">Proceed to Buy</a></p>
+        <form class="box" id="checkout" action="index.html" method="get">
+            <fieldset>
+                <legend>Checkout</legend>
+                <label for="checkout-name">Full Name</label>
+                <input type="text" id="checkout-name" name="name" required >
+                <label for="mobile">Mobile Number</label>
+                <input type="tel" id="mobile" name="mobile" required pattern="[0-9]{10}">
+                <label for="address">Address</label>
+                <textarea id="address" name="address" rows="3" required></textarea>
+                <label for="pay">Payment Method</label>
+                <select id="pay" name="pay">
+                    <option>Cash on Delivery</option>
+                    <option>UPI</option>
+                </select>
+                <input type="submit" value="Place Order">
+            </fieldset>
+        </form>
+        <form class="box" id="signin" action="index.html" method="get">
+            <fieldset>
+                <legend>Sign In</legend>
+                <label for="signin-email">Email</label>
+                <input type="email" id="signin-email" name="email" required >
+                <label for="signin-password">Password</label>
+                <input type="password" id="signin-password" required minlength="6">
+                <input type="submit" value="Sign In">
+            </fieldset>
+        </form>
+    </main>
+
+    <footer>
+        <p><a href="#search">Back to top</a></p>
+        <p>&copy; 2026 ShopEasy (college project)</p>
+    </footer>
+</body>
+</html>
