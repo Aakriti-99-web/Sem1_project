@@ -1,0 +1,76 @@
+/* Element selectors */
+body { margin: 0; font-family: Arial, sans-serif; background-color: #eaeded; }
+a { color: #007185; text-decoration: none; }
+img { max-width: 100%; }
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #131921;
+    color: white;
+    padding: 10px 20px;
+}
+header a { color: white; }
+
+nav { background-color: #232f3e; padding: 10px; }
+nav ul { display: flex; justify-content: center; margin: 0; padding: 0; }
+nav li { display: block; margin: 0 15px; }
+nav a { color: white; }
+
+main { padding: 15px; }
+footer { background-color: #232f3e; color: white; text-align: center; padding: 10px; }
+footer a { color: white; }
+
+input, select, textarea { padding: 8px; font-size: 1em; }
+input[type="submit"], .button {
+    display: inline-block;
+    background-color: #ffd814;
+    color: black;
+    border: 1px solid #c7a600;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+
+/* Class selectors */
+.banner { background-color: #febd69; text-align: center; padding: 30px; }
+
+.card {
+    float: left;
+    width: 21%;
+    height: 340px;
+    margin: 1%;
+    padding: 0.5%;
+    border: 1px solid #dddddd;
+    background-color: white;
+    text-align: center;
+}
+.card img {
+    height: 170px;
+    max-width: 100%;
+}
+.end { clear: both; }
+.price { font-size: 1.2em; color: #b12704; }
+.price del { color: gray; font-size: 0.8em; }
+
+.box { background-color: white; padding: 20px; margin: 0 0 20px 0; }
+.photo { float: left; width: 40%; margin-right: 20px; }
+
+fieldset label, fieldset input, fieldset select, fieldset textarea {
+    display: block;
+    margin: 0 0 10px 0;
+    width: 90%;
+}
+
+table { width: 100%; background-color: white; border: 1px solid gray; }
+th, td { border: 1px solid #dddddd; padding: 8px; text-align: left; }
+
+/* Media queries: tablet and mobile */
+@media (max-width: 900px) {
+    .card { width: 46%; }
+}
+@media (max-width: 600px) {
+    header, nav ul { flex-direction: column; text-align: center; }
+    nav li { margin: 5px; }
+    .card, .photo { float: none; width: auto; height: auto; }
+}
